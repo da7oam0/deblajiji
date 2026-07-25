@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box
+}
+body {
+  min-height: 100vh;
+}
+ul {
+  display: flex;
+  gap: 20px;
+}
+li {
+  list-style: none;
+  font-size: 13px;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  height: 50px;
+  position: relative;
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+}
+.title {
+  display: flex;
+  flex-direction: column;
+}
+.title p, .title h3 {
+  line-height: 17px;
+  position: relative;
+  left: 60%;
+}
+.title p {
+  color: white;
+}
+.title h3 {
+  color: red;
+}
+a {
+  text-decoration: none;
+  color: white;
+}
+a:hover {
+  color: red;
+}
+
