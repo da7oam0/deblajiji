@@ -1,10 +1,13 @@
-* {
+@media (max-width: 767px) {
+  * {
   margin: 0;
   padding: 0;
   box-sizing: border-box
 }
 body {
   min-height: 100vh;
+  background-color: black;
+  color: white;
 }
 ul {
   display: flex;
@@ -12,7 +15,7 @@ ul {
 }
 li {
   list-style: none;
-  font-size: 13px;
+  font-size: 15px;
 }
 nav {
   display: flex;
@@ -29,7 +32,7 @@ nav {
 .title p, .title h3 {
   line-height: 17px;
   position: relative;
-  left: 60%;
+  left: 80%;
 }
 .title p {
   color: white;
@@ -44,4 +47,28 @@ a {
 a:hover {
   color: red;
 }
-
+.img {
+  height: 150px;
+  background-image: url(./2.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.card {
+  border: 1px solid red;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 120px;
+  gap: 4px;
+  padding: 7px;
+  border-radius: 10px;
+  margin: 3px;
+}
+.cards {
+  display: flex;
+}
+.cards .card i {
+  font-size: 25px;
+}
+}
